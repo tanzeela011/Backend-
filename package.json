@@ -1,0 +1,14 @@
+{
+  "name": "student-management-system",
+  "version": "1.0.0",
+  "description": "",
+  "author": "Tanzeela Mukhtar",
+  "type": "module",
+  "main": "server .js",
+  "scripts": {
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express.js": "^1.0.0"
+  }
+}
